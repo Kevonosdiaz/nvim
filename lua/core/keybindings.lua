@@ -6,7 +6,7 @@ end
 -- map("n", "<C-u>", "<C-u>zz")
 -- map("n", "<C-d>", "<C-d>zz")
 
-map({"i", "t", "v"}, "<C-[", "<Esc>", { desc = "Return to normal mode" })
+map({ "i", "t", "v" }, "<C-[", "<Esc>", { desc = "Return to normal mode" })
 
 -- Clear highlights on search when pressing <Esc> in normal mode
 map("n", "<Esc>", "<cmd>nohlsearch<CR>")
@@ -21,7 +21,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 })
 
 -- Rebind <C-L> clear command to avoid conflict with smart-splits
-map("n", "<C-[>", function()
+map({ "n", "i" }, "<Esc>", function()
   vim.cmd("nohlsearch")
   vim.cmd("redraw")
 
