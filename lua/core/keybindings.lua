@@ -6,6 +6,9 @@ end
 -- map("n", "<C-u>", "<C-u>zz")
 -- map("n", "<C-d>", "<C-d>zz")
 
+map({"i", "t", "v"}, "jk", "<Esc>", { desc = "Return to normal mode" })
+map({"i", "t", "v"}, "kj", "<Esc>", { desc = "Return to normal mode" })
+
 -- Clear highlights on search when pressing <Esc> in normal mode
 map("n", "<Esc>", "<cmd>nohlsearch<CR>")
 
