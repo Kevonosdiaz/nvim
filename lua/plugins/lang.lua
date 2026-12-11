@@ -21,14 +21,14 @@ return {
       require("config.lspconfig")
     end,
   },
-  {
-    "mason-org/mason-lspconfig.nvim",
-    dependencies = {
-      { "mason-org/mason.nvim", opts = {} },
-      "neovim/nvim-lspconfig",
-    },
-    opts = {},
-  },
+  -- {
+  --   "mason-org/mason-lspconfig.nvim",
+  --   dependencies = {
+  --     { "mason-org/mason.nvim", opts = {} },
+  --     "neovim/nvim-lspconfig",
+  --   },
+  --   opts = {},
+  -- },
   {
     "saghen/blink.cmp",
     dependencies = {
