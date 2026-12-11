@@ -44,23 +44,23 @@ return {
   --   -- Lazy loading is not recommended because it is very tricky to make it work correctly in all situations.
   --   lazy = false,
   -- },
-  {
-    "stevearc/aerial.nvim",
-    opts = {
-      layout = {
-        min_width = 50,
-        default_direction = "prefer_left",
-      },
-    },
-    -- Optional dependencies
-    dependencies = {
-      "nvim-treesitter/nvim-treesitter",
-      "nvim-tree/nvim-web-devicons",
-    },
-    config = function()
-      vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle!<CR>")
-    end,
-  },
+  -- {
+  --   "stevearc/aerial.nvim",
+  --   opts = {
+  --     layout = {
+  --       min_width = 50,
+  --       default_direction = "prefer_left",
+  --     },
+  --   },
+  --   -- Optional dependencies
+  --   dependencies = {
+  --     "nvim-treesitter/nvim-treesitter",
+  --     "nvim-tree/nvim-web-devicons",
+  --   },
+  --   config = function()
+  --     vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle!<CR>")
+  --   end,
+  -- },
   -- {
   --   "stevearc/overseer.nvim",
   --   ---@module 'overseer'
