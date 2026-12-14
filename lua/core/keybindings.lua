@@ -21,7 +21,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 })
 
 -- Rebind <C-L> clear command to avoid conflict with smart-splits
-map({ "n", "i" }, "<Esc>", function()
+map({ "n", "i" }, "<C-]>", function()
   vim.cmd("nohlsearch")
   vim.cmd("redraw")
 
