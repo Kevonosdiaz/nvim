@@ -28,7 +28,7 @@ return {
     },
     ft_map = {
       lua = { "Lua_5.5" },
-      cpp = { "cpp", "Qt_6", "CMake" },
+      cpp = { "C++", "Qt_6", "CMake" },
       py = { "Python_3" },
       go = { "Go" },
     },
