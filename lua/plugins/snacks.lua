@@ -13,6 +13,9 @@ return {
       input = { enabled = true },
       picker = { enabled = true },
       quickfile = { enabled = true },
+      terminal = { enabled = true, win = {
+        position = "bottom",
+      } },
       -- explorer = { enabled = true, git_status = true },
       -- scope = { enabled = true },
       -- statuscolumn = { enabled = true },
@@ -94,7 +97,14 @@ return {
         end,
         desc = "[G]it [S]tatus",
       },
-      -- Search
+      {
+        "<C-t>",
+        function()
+          Snacks.terminal.toggle()
+        end,
+        mode = { "n", "t" },
+        desc = "Toggle terminal",
+      },
     },
   },
 }
