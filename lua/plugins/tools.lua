@@ -1,4 +1,5 @@
 return {
+  -- { "sindrets/diffview.nvim" },
   { "nvim-mini/mini.nvim", version = false },
   {
     "kdheepak/lazygit.nvim",
@@ -33,45 +34,4 @@ return {
       require("config.telescope")
     end,
   },
-  -- {
-  --   "stevearc/oil.nvim",
-  --   ---@module 'oil'
-  --   ---@type oil.SetupOpts
-  --   opts = {},
-  --   -- Optional dependencies
-  --   dependencies = { { "nvim-mini/mini.icons", opts = {} } },
-  --   -- dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
-  --   -- Lazy loading is not recommended because it is very tricky to make it work correctly in all situations.
-  --   lazy = false,
-  -- },
-  -- {
-  --   "stevearc/aerial.nvim",
-  --   opts = {
-  --     layout = {
-  --       min_width = 50,
-  --       default_direction = "prefer_left",
-  --     },
-  --   },
-  --   -- Optional dependencies
-  --   dependencies = {
-  --     "nvim-treesitter/nvim-treesitter",
-  --     "nvim-tree/nvim-web-devicons",
-  --   },
-  --   config = function()
-  --     vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle!<CR>")
-  --   end,
-  -- },
-  -- {
-  --   "stevearc/overseer.nvim",
-  --   ---@module 'overseer'
-  --   ---@type overseer.SetupOpts
-  --   opts = {},
-  -- },
-  -- {
-  --   "stevearc/quicker.nvim",
-  --   ft = "qf",
-  --   ---@module "quicker"
-  --   ---@type quicker.SetupOptions
-  --   opts = {},
-  -- },
 }

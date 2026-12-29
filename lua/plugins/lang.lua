@@ -21,14 +21,6 @@ return {
       require("config.lspconfig")
     end,
   },
-  -- {
-  --   "mason-org/mason-lspconfig.nvim",
-  --   dependencies = {
-  --     { "mason-org/mason.nvim", opts = {} },
-  --     "neovim/nvim-lspconfig",
-  --   },
-  --   opts = {},
-  -- },
   {
     "saghen/blink.cmp",
     dependencies = {
@@ -121,21 +113,6 @@ return {
     --   { "<localLeader>l", "", desc = "+vimtex" },
     -- },
   },
-  -- {
-  --   "nvim-orgmode/orgmode",
-  --   event = "VeryLazy",
-  --   ft = { "org" },
-  --   config = function()
-  --     -- Setup orgmode
-  --     require("orgmode").setup({
-  --       org_agenda_files = "~/orgfiles/**/*",
-  --       org_default_notes_file = "~/orgfiles/refile.org",
-  --     })
-  --
-  --     -- Experimental LSP support
-  --     vim.lsp.enable("org")
-  --   end,
-  -- },
   { -- Autoformat
     "stevearc/conform.nvim",
     event = { "BufWritePre" },

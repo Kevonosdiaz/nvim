@@ -19,18 +19,9 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
--- require("aerial").setup({
---   -- optionally use on_attach to set keymaps when aerial has attached to a buffer
---   on_attach = function(bufnr)
---     -- Jump forwards/backwards with '{' and '}'
---     vim.keymap.set("n", "{", "<cmd>AerialPrev<CR>", { buffer = bufnr })
---     vim.keymap.set("n", "}", "<cmd>AerialNext<CR>", { buffer = bufnr })
---   end,
--- })
-
--- Enable mini.nvim plugins
+-- Enable plugins
 require("mini.ai").setup()
 require("mini.surround").setup()
 require("mini.bracketed").setup()
 
-vim.g.lazygit_floating_window_scaling_factor = 0.95 -- scaling factor for floating window
+vim.g.lazygit_floating_window_scaling_factor = 1.0 -- scaling factor for floating window
