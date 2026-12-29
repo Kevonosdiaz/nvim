@@ -1,3 +1,6 @@
+-- Workaround for deprecated calls in older plugins for now
+vim.deprecate = function() end
+
 -- Includes vim settings and keybindings
 require("core")
 
