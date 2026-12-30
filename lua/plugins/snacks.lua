@@ -15,6 +15,7 @@ return {
       quickfile = { enabled = true },
       terminal = { enabled = true, win = {
         position = "bottom",
+        height = 0.25,
       } },
       -- explorer = { enabled = true, git_status = true },
       -- scope = { enabled = true },
